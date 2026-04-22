@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Privacy Policy — Calculator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #0b0f19;
+            color: #e2e8f0;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            padding: 24px 16px calc(24px + env(safe-area-inset-bottom, 0px));
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: #151b2b;
+            border: 1px solid #1e293b;
+            border-radius: 20px;
+            padding: 32px 28px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 24px 20px;
+                border-radius: 16px;
+            }
+        }
+
+        /* Header */
+        .page-header {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .page-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #f8fafc;
+            margin-bottom: 8px;
+            letter-spacing: -0.3px;
+        }
+
+        .page-header .subtitle {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        /* Meta Info */
+        .meta-info {
+            background: #0f172a;
+            border: 1px solid #1e293b;
+            border-radius: 14px;
+            padding: 20px 24px;
+            margin-bottom: 28px;
+        }
+
+        .meta-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #1e293b;
+            font-size: 14px;
+        }
+
+        .meta-row:last-child {
+            border-bottom: none;
+        }
+
+        .meta-label {
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        .meta-value {
+            color: #f1f5f9;
+            font-weight: 600;
+            text-align: right;
+        }
+
+        @media (max-width: 480px) {
+            .meta-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 2px;
+            }
+            .meta-value {
+                text-align: left;
+            }
+        }
+
+        /* Sections */
+        h2 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #f8fafc;
+            margin: 32px 0 14px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        p {
+            color: #cbd5e1;
+            font-size: 15px;
+            margin-bottom: 14px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 14px 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 10px;
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+
+        ul li::before {
+            content: "✕";
+            position: absolute;
+            left: 0;
+            top: 1px;
+            color: #ef4444;
+            font-weight: 700;
+            font-size: 13px;
+        }
+
+        .check-list li::before {
+            content: "✓";
+            color: #22c55e;
+        }
+
+        .highlight-box {
+            background: rgba(59, 130, 246, 0.08);
+            border-left: 4px solid #3b82f6;
+            border-radius: 0 10px 10px 0;
+            padding: 16px 20px;
+            margin: 18px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            color: #e2e8f0;
+            font-size: 15px;
+        }
+
+        .highlight-box strong {
+            color: #60a5fa;
+        }
+
+        /* Contact */
+        .contact-section {
+            text-align: center;
+            padding-top: 10px;
+        }
+
+        .contact-section p {
+            color: #94a3b8;
+            font-size: 15px;
+            margin-bottom: 16px;
+        }
+
+        .email-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.25s ease;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+        }
+
+        .email-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.45);
+        }
+
+        .email-link:active {
+            transform: scale(0.97);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 1px solid #1e293b;
+            color: #475569;
+            font-size: 13px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #0f172a;
+            border: 1px solid #1e293b;
+            color: #60a5fa;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 6px 14px;
+            border-radius: 50px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="page-header">
+            <div class="badge">Privacy Policy</div>
+            <h1>Calculator</h1>
+            <p class="subtitle">Your privacy is our priority. No data. No tracking. No compromises.</p>
+        </div>
+
+        <div class="meta-info">
+            <div class="meta-row">
+                <span class="meta-label">App Name</span>
+                <span class="meta-value">Calculator</span>
+            </div>
+            <div class="meta-row">
+                <span class="meta-label">Package Name</span>
+                <span class="meta-value">com.bluecalculator.mywebapp</span>
+            </div>
+            <div class="meta-row">
+                <span class="meta-label">Developer</span>
+                <span class="meta-value">BlueApps</span>
+            </div>
+            <div class="meta-row">
+                <span class="meta-label">Contact</span>
+                <span class="meta-value">blueappsmanager@gmail.com</span>
+            </div>
+            <div class="meta-row">
+                <span class="meta-label">Last Updated</span>
+                <span class="meta-value">22 April 2026</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>App Type & Behavior</h2>
+            <p>Calculator is a simple, lightweight tool designed to perform basic and scientific mathematical operations directly on your device. It is built to work entirely offline and does not require any internet connection to function.</p>
+            <p>The app does not require any login or sign-up. You can open it and start calculating immediately — no account creation, no password, and no verification needed.</p>
+            <p>Most importantly, Calculator does <strong>not collect, store, or share</strong> any type of personal user data. Everything you type stays on your device and disappears as soon as you close or refresh the app.</p>
+
+            <h2>Data & Privacy Rules</h2>
+            <p>We believe privacy is a fundamental right. To be completely transparent, here is a clear list of what this app <strong>does not</strong> collect:</p>
+            <ul>
+                <li>Name or username</li>
+                <li>Email address</li>
+                <li>Phone number</li>
+                <li>Contacts from your device</li>
+                <li>Photos, media, or files</li>
+                <li>Precise location or address</li>
+                <li>Device identifiers or IP address</li>
+                <li>Login or account details</li>
+            </ul>
+            <div class="highlight-box">
+                <p><strong>No account system:</strong> There is no sign-up, sign-in, or user profile feature in this app. We have no database of users and no way to identify who is using the app.</p>
+            </div>
+            <p>The app does not track your behavior, does not monitor your usage patterns, and does not use any analytics services such as Google Analytics, Firebase Analytics, or similar tools.</p>
+            <p>Because no personal data is collected in the first place, the app does not share any data with third parties — now or ever.</p>
+
+            <h2>Permissions & Internet Usage</h2>
+            <p>Calculator is designed to run with <strong>zero sensitive permissions</strong>. It does not request access to:</p>
+            <ul>
+                <li>Contacts</li>
+                <li>Camera</li>
+                <li>Microphone</li>
+                <li>Storage or personal files</li>
+                <li>Location / GPS</li>
+                <li>SMS or call logs</li>
+            </ul>
+            <p>The app may require basic network permissions if you choose to open external links (such as the Contact email), but no personal data is transmitted to or stored by the developer during this process.</p>
+
+            <h2>Advertisements & Third-Party Services</h2>
+            <div class="highlight-box">
+                <p><strong>100% Ad-Free Experience:</strong> This app contains no advertisements of any kind. You will not see banner ads, interstitial ads, rewarded video ads, or native ads while using Calculator.</p>
+            </div>
+            <p>Additionally, the app does not integrate any third-party SDKs or services, including:</p>
+            <ul class="check-list">
+                <li>Ad networks (no AdMob, no Meta Audience Network, no Adsterra)</li>
+                <li>Analytics platforms</li>
+                <li>Social login providers</li>
+                <li>Crash reporting tools that collect user identifiers</li>
+            </ul>
+            <p>This means there is absolutely <strong>no user tracking</strong>, <strong>no behavioral profiling</strong>, and <strong>no cross-app or cross-site tracking</strong> occurring within this app.</p>
+
+            <h2>Children's Privacy / Age Limitation</h2>
+            <p>Calculator is safe for all age groups. It does not contain harmful, inappropriate, or adult content. The interface is clean and the functionality is limited to mathematical calculations.</p>
+            <p>However, the app is intended for users aged <strong>13 and above</strong>. Since the app does not collect any personal data, it does not create additional privacy risks for younger users. Even so, we recommend parental guidance for children under 13 to ensure appropriate use of digital tools.</p>
+
+            <h2>Changes to This Policy</h2>
+            <p>We may update this Privacy Policy in the future to reflect changes in the app or legal requirements. Whenever an update is made, the <strong>Last Updated</strong> date at the top of this page will be revised accordingly.</p>
+            <p>We encourage users to review this Privacy Policy periodically to stay informed. Continued use of the app after any changes constitutes acceptance of the updated policy.</p>
+
+            <h2>Contact Us</h2>
+            <div class="contact-section">
+                <p>If you have any questions, concerns, or feedback about this Privacy Policy or the app, please feel free to reach out to us.</p>
+                <a href="mailto:blueappsmanager@gmail.com" class="email-link">blueappsmanager@gmail.com</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 BlueApps. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
